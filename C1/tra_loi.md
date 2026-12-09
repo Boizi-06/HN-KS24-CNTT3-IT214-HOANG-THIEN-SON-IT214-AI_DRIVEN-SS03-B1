@@ -1,0 +1,3 @@
+# Trả lời bài C1
+
+Nếu Nam giao luôn cho agent mà không hỏi chị Linh trước, agent sẽ phải tự đoán bốn điều không có trong kho mã: bảng tính của chị Linh đang đọc những dòng nào của báo cáo, vị trí đặt phần "Việc chưa giao", việc đã xong mà chưa có người phụ trách có được liệt kê không, và mục đích chị Linh dùng phần này để trình bày cho phù hợp. Khi kết quả làm sai ý chị Linh hoặc làm hỏng bảng tính đang đọc báo cáo, chỗ sai đó thuộc nguồn **thiếu thông tin từ yêu cầu (yêu cầu chưa rõ / thiếu ngữ cảnh)** do người giao việc không hỏi và không cung cấp trước, chứ không phải do agent đọc sai mã nguồn.
